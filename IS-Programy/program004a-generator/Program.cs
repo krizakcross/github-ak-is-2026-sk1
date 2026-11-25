@@ -37,7 +37,7 @@ while (again.ToLower() == "a")
     }
 
     // Rekapitulace zadaných hodnot
-        Console.WriteLine();
+    Console.WriteLine();
     Console.WriteLine("===================================================================");
     Console.WriteLine($"Počet čísel: {n}; Dolní mez: {lowerBound}; Horní mez: {upperBound} ");
     Console.WriteLine("===================================================================");
@@ -54,7 +54,8 @@ while (again.ToLower() == "a")
     int positive = 0;
     int negative = 0;
     int zero = 0;
-
+    int even = 0;
+    int odd = 0;
 
     // Generování náhodných čísel a jejich uložení do pole
     Console.WriteLine("Vygenerovaná pseudonáhodná čísla: ");
@@ -63,21 +64,29 @@ while (again.ToLower() == "a")
         myRandNumbs[i] = myRandNumb.Next(lowerBound, upperBound + 1);
         Console.Write($"{myRandNumbs[i]}; ");
 
+        // záporná kladná nuly
         if (myRandNumbs[i] < 0)
             negative++;
         else if (myRandNumbs[i] > 0)
             positive++;
         else
             zero++;
+        // sudá nebo lichá
+        if (myRandNumbs[i] % 2 == 0)
+            even++;
+        else
+            odd++;
+
 
     }
 
-
-    Console.WriteLine();
+      Console.WriteLine();
     Console.WriteLine("=================================");
     Console.WriteLine($"Počet záporných čísel: {negative}");
     Console.WriteLine($"Počet kladných čísel: {positive}");
     Console.WriteLine($"Počet nul: {zero}");
+    Console.WriteLine($"Počet lichých: {odd}");
+    Console.WriteLine($"Počet sudých: {even}");
     Console.WriteLine("================================");
 
     // Dotaz na opakování
