@@ -80,7 +80,7 @@ while (again.ToLower() == "a")
 
     }
 
-      Console.WriteLine();
+    Console.WriteLine();
     Console.WriteLine("=================================");
     Console.WriteLine($"Počet záporných čísel: {negative}");
     Console.WriteLine($"Počet kladných čísel: {positive}");
