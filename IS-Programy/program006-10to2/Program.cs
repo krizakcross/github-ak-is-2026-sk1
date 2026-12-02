@@ -72,6 +72,18 @@ while (again.ToLower() == "a")
         }
     }
 
+
+    // Rekapitulace zadaných hodnot
+    Console.WriteLine();
+    Console.WriteLine("====================");
+    Console.WriteLine($"Maximum: {max}");
+    Console.WriteLine($"Pozice maxima: {posMax + 1}");
+    Console.WriteLine("====================");
+    Console.WriteLine($"Minimum: {min}");
+    Console.WriteLine($"Pozice minima: {posMin + 1}");
+    Console.WriteLine("====================");
+    Console.WriteLine();
+
     // Převod maxima do binární soustavy
 
     // Ošetření speciálních případů
@@ -99,32 +111,23 @@ while (again.ToLower() == "a")
         while (tempMax > 0)
         {
             // Určíme zbytek
-            zbytky[count] = tempMax % 2;
+            zbytky[zbytcount] = tempMax % 2;
 
             // celočíselné dělení dvěma
             tempMax = tempMax / 2;
 
             // Zvýšení počtu nalezených zbytků
-            count++;
+            zbytcount++;
 
         }
         // Výpis zbytků v opačném pořadí (zprava doleva)
-
-
-
-
+        Console.Write($"Binární zápis maxima ({max}): ");
+        for (int i = zbytcount - 1; i >= 0; i--)
+        {
+            Console.Write(zbytky[i]);
+        }
+        Console.WriteLine();
     }
-
-    // Rekapitulace zadaných hodnot
-    Console.WriteLine();
-    Console.WriteLine("====================");
-    Console.WriteLine($"Maximum: {max}");
-    Console.WriteLine($"Pozice maxima: {posMax + 1}");
-    Console.WriteLine("====================");
-    Console.WriteLine($"Minimum: {min}");
-    Console.WriteLine($"Pozice minima: {posMin + 1}");
-    Console.WriteLine("====================");
-    Console.WriteLine();
 
     // Dotaz na opakování
     Console.WriteLine();
