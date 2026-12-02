@@ -72,6 +72,49 @@ while (again.ToLower() == "a")
         }
     }
 
+    // Převod maxima do binární soustavy
+
+    // Ošetření speciálních případů
+
+    if (max == 0)
+    {
+        Console.WriteLine("Binární zápis maxima: 0");
+    }
+    else if (max < 0)
+    {
+        Console.WriteLine("Maximum je záporné číslo");
+    }
+    else
+    {
+        // Pracovní proměná
+        int tempMax = max;
+
+        // Pole pro uložení zbytků
+        int[] zbytky = new int[32];
+
+        // Počítadlo kolik bitů (zbytků) jsme získali
+        int zbytcount = 0;
+
+        // cyklus - dělení dvěmi dokud podíl neklesne na nulu
+        while (tempMax > 0)
+        {
+            // Určíme zbytek
+            zbytky[count] = tempMax % 2;
+
+            // celočíselné dělení dvěma
+            tempMax = tempMax / 2;
+
+            // Zvýšení počtu nalezených zbytků
+            count++;
+
+        }
+        // Výpis zbytků v opačném pořadí (zprava doleva)
+
+
+
+
+    }
+
     // Rekapitulace zadaných hodnot
     Console.WriteLine();
     Console.WriteLine("====================");
