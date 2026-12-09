@@ -43,13 +43,13 @@ while (again.ToLower() == "a")
 
     // Inicializace generátoru nahodných čísel
     Random myRandNumb = new Random();
-    
+
 
     // Generování náhodných čísel a jejich uložení do pole
     Console.WriteLine("Vygenerovaná pseudonáhodná čísla: ");
     for (int i = 0; i < myRandNumbs.Length; i++)
     {
-        myRandNumbs[i] = myRandNumb.Next(lowerBound, upperBound+1);
+        myRandNumbs[i] = myRandNumb.Next(lowerBound, upperBound + 1);
         Console.Write($"{myRandNumbs[i]}; ");
     }
 
@@ -66,6 +66,7 @@ while (again.ToLower() == "a")
     // Vnější cyklus: určuje počet průchodů polem
     for (int i = 0; i < n - 1; i++)
     {
+        numCompare++;
         // Vnitřní cyklus
         for (int j = 0; j < n - 1 - i; j++)
         {
@@ -74,6 +75,7 @@ while (again.ToLower() == "a")
                 int tmp = myRandNumbs[j + 1];
                 myRandNumbs[j + 1] = myRandNumbs[j];
                 myRandNumbs[j] = tmp;
+                numSwaps++;
             }
         }
 
@@ -83,19 +85,24 @@ while (again.ToLower() == "a")
     // Výpis seřazeného pole
     Console.WriteLine();
     Console.WriteLine();
+
     Console.WriteLine("=================================================");
     Console.WriteLine("Seřazená čísla pomocí bubble sort: ");
+    Console.WriteLine();
+
+    Console.ForegroundColor = ConsoleColor.White;
     for (int i = 0; i < n; i++)
     {
         Console.Write($"{myRandNumbs[i]}; ");
     }
-   
+    Console.ResetColor();
+    Console.WriteLine();
+    Console.WriteLine();
+    Console.WriteLine($"Počet porovnání = {numCompare} Počet prohození = {numSwaps}");
+    Console.WriteLine($"Čas na seřazení = {Stopky.TimeElapsed}");
 
 
-
-   
     // Rekapitulace zadaných hodnot
-        Console.WriteLine();
     Console.WriteLine("===================================================================");
     Console.WriteLine($"Počet čísel: {n}; Dolní mez: {lowerBound}; Horní mez: {upperBound} ");
     Console.WriteLine("===================================================================");
