@@ -1,4 +1,5 @@
-﻿string again = "a";
+﻿using System.Diagnostics;
+string again = "a";
 // Řídicí cyklus aplikace:
 // .ToLower() převede vstup na malá písmena, takže program pokračuje při zadání 'a' i 'A'.
 // Jakýkoliv jiný vstup program ukončí.
@@ -52,14 +53,28 @@ while (again.ToLower() == "a")
         Console.Write($"{myRandNumbs[i]}; ");
     }
 
+    // Seřazení pomocí bubble sortu
+
+    // Proměnné pro analýzu algoritmu
+    long numCompare = 0; // Počet porovnání
+    long numSwaps = 0; // Počet provedených výměn
+
+    // Stopky pro změření realného času
+    Stopwatch Stopky = new Stopwatch();
+    Stopky.Start();
+   
+   
+   
+   
+   
+   
     // Rekapitulace zadaných hodnot
-        Console.WriteLine();
+    Console.WriteLine();
     Console.WriteLine("===================================================================");
     Console.WriteLine($"Počet čísel: {n}; Dolní mez: {lowerBound}; Horní mez: {upperBound} ");
     Console.WriteLine("===================================================================");
     Console.WriteLine();
 
-    // Zde budeme pokračovat konkrétním algoritmem
 
     // Dotaz na opakování
     Console.WriteLine();
