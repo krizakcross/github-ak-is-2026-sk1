@@ -99,7 +99,7 @@ while (again.ToLower() == "a")
     Console.WriteLine();
     Console.WriteLine();
     Console.WriteLine($"Počet porovnání = {numCompare} Počet prohození = {numSwaps}");
-    Console.WriteLine($"Čas na seřazení = {Stopky.TimeElapsed}");
+    Console.WriteLine($"Čas na seřazení = {Stopky.Elapsed}");
 
 
     // Rekapitulace zadaných hodnot
