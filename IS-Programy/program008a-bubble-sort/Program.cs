@@ -62,14 +62,40 @@ while (again.ToLower() == "a")
     // Stopky pro změření realného času
     Stopwatch Stopky = new Stopwatch();
     Stopky.Start();
+
+    // Vnější cyklus: určuje počet průchodů polem
+    for (int i = 0; i < n - 1; i++)
+    {
+        // Vnitřní cyklus
+        for (int j = 0; j < n - 1 - i; j++)
+        {
+            if (myRandNumbs[j] > myRandNumbs[j + 1])
+            {
+                int tmp = myRandNumbs[j + 1];
+                myRandNumbs[j + 1] = myRandNumbs[j];
+                myRandNumbs[j] = tmp;
+            }
+        }
+
+    }
+    Stopky.Stop();
+
+    // Výpis seřazeného pole
+    Console.WriteLine();
+    Console.WriteLine();
+    Console.WriteLine("=================================================");
+    Console.WriteLine("Seřazená čísla pomocí bubble sort: ");
+    for (int i = 0; i < n; i++)
+    {
+        Console.Write($"{myRandNumbs[i]}; ");
+    }
    
-   
-   
-   
-   
+
+
+
    
     // Rekapitulace zadaných hodnot
-    Console.WriteLine();
+        Console.WriteLine();
     Console.WriteLine("===================================================================");
     Console.WriteLine($"Počet čísel: {n}; Dolní mez: {lowerBound}; Horní mez: {upperBound} ");
     Console.WriteLine("===================================================================");
