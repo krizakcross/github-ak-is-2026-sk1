@@ -1,0 +1,15 @@
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\bin\Debug\net9.0\program010a-reverse-pole.exe
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\bin\Debug\net9.0\program010a-reverse-pole.deps.json
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\bin\Debug\net9.0\program010a-reverse-pole.runtimeconfig.json
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\bin\Debug\net9.0\program010a-reverse-pole.dll
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\bin\Debug\net9.0\program010a-reverse-pole.pdb
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\obj\Debug\net9.0\program010a-reverse-pole.GeneratedMSBuildEditorConfig.editorconfig
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\obj\Debug\net9.0\program010a-reverse-pole.AssemblyInfoInputs.cache
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\obj\Debug\net9.0\program010a-reverse-pole.AssemblyInfo.cs
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\obj\Debug\net9.0\program010a-reverse-pole.csproj.CoreCompileInputs.cache
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\obj\Debug\net9.0\program010a-reverse-pole.sourcelink.json
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\obj\Debug\net9.0\program010a-reverse-pole.dll
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\obj\Debug\net9.0\refint\program010a-reverse-pole.dll
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\obj\Debug\net9.0\program010a-reverse-pole.pdb
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\obj\Debug\net9.0\program010a-reverse-pole.genruntimeconfig.cache
+C:\aaa\github-ak-is-2026-sk1\IS-Programy\program010a-reverse-pole\obj\Debug\net9.0\ref\program010a-reverse-pole.dll
